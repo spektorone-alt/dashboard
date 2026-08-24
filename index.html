@@ -124,7 +124,7 @@ body{
   #lockBox img{height:60px; margin-bottom:14px;}
   #lockBox h2{margin:0 0 6px; font-size:1.15rem;}
   #lockBox p{margin:0 0 18px; font-size:.85rem; color:#666;}
-  #lockInput{
+  #lockUser, #lockInput{
     width:100%; padding:12px; font-size:1rem; text-align:center;
     border:1.5px solid #ddd; border-radius:8px; margin-bottom:12px;
     box-sizing:border-box;
@@ -140,7 +140,7 @@ body{
   <div id="lockBox">
     <h2>כניסה למערכת</h2>
     <p>אדר בצקים - אנא הזן שם משתמש וסיסמה</p>
-    <input type="text" id="lockUser" placeholder="שם משתמש" autocomplete="off" style="margin-bottom:10px">
+    <input type="text" id="lockUser" placeholder="שם משתמש" autocomplete="off">
     <input type="password" id="lockInput" placeholder="סיסמה" autocomplete="off">
     <button id="lockBtn">כניסה</button>
     <div id="lockErr">שם משתמש או סיסמה שגויים</div>
@@ -151,7 +151,8 @@ body{
   var USERS = {
     "lila.adar": {password:"lila1234", name:"ליליה גוטין"},
     "spektor":   {password:"2501",     name:"אלכס ספקטור"},
-    "elihu":     {password:"eli1234",  name:"אליהו אטל"}
+    "elihu":     {password:"eli1234",  name:"אליהו אטל"},
+    "ronb":      {password:"ron1234",  name:"רון בר יוסף"}
   };
   var AUTH_KEY = "adar_dashboard_auth";
   var NAME_KEY = "adar_user_name";
